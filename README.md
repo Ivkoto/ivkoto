@@ -21,7 +21,6 @@ Beyond coding, I am deeply interested in a variety of activities that inspire an
 #### 🌱 Currently Learning
 [![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/docs/)
-[![.NET Aspire](https://img.shields.io/badge/.NET_Aspire-512BD4?style=flat&logo=dotnet&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/aspire/)
 
 #### 📫 How to reach me
 
