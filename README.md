@@ -18,7 +18,7 @@ Beyond coding, I am deeply interested in a variety of activities that inspire an
 [![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat&logo=blazor&logoColor=white)](https://learn.microsoft.com/en-us/aspnet/core/blazor/?view=aspnetcore-10.0)
 
 
-#### 🌱 Currently Learning
+#### 🌱 Learning
 [![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/docs/)
 
